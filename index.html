@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countdown Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="title-wrap">
+        <h1>Countdown Timer</h1>
+        <p>Crista Rei and Joshino see eachother in...</p>
+      </header>
+
+      <section class="controls" aria-label="Countdown controls">
+        <div class="field-row">
+          <label for="dateInput">Pick a Date</label>
+          <input id="dateInput" type="date" />
+        </div>
+        <div class="field-row">
+          <label for="timeInput">Pick a Time</label>
+          <input id="timeInput" type="time" />
+        </div>
+        <button id="actionButton" type="button">Start Countdown</button>
+        <p id="statusMessage" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="heart-wrap" aria-live="polite" aria-label="Countdown display">
+        <svg viewBox="0 0 500 450" class="heart-outline" role="presentation" aria-hidden="true">
+          <path
+            d="M 250,400 C 250,400 50,280 50,180 C 50,120 80,80 130,80 C 180,80 220,120 250,160 C 280,120 320,80 370,80 C 420,80 450,120 450,180 C 450,280 250,400 250,400 Z"
+          />
+        </svg>
+
+        <div id="placeholder" class="placeholder">
+          <div class="placeholder-heart">❤</div>
+          <p>Choose a date and time above</p>
+        </div>
+
+        <div id="countdownGrid" class="countdown-grid hidden">
+          <article class="time-box time-hours">
+            <p id="hoursValue" class="time-value">00</p>
+            <p class="time-label">Hours</p>
+          </article>
+          <article class="time-box time-minutes">
+            <p id="minutesValue" class="time-value">00</p>
+            <p class="time-label">Minutes</p>
+          </article>
+          <article class="time-box time-seconds">
+            <p id="secondsValue" class="time-value">00</p>
+            <p class="time-label">Seconds</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
